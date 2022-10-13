@@ -5,7 +5,7 @@ DistanceSensor distance = hardwareMap.get(DistanceSensor.class, "distance");
 ```
 
 ### Retrieving Data
-> There are other metric units you can use (CM, MM, M), but you can also convert the values on your own. In this example, data retrieved from the Distance Sensor is displayed in the Telemetry frame of the Driver Hub.
+> There are other metric units you can use (CM, MM, M), but you can also convert the values on your own. In this example, data retrieved from the Distance Sensor is returned as a double in the Telemetry frame of the Driver Hub.
 ```java
 while (opModeIsActive(){
      telemetry.addData("Distance", distance.getDistance(DistanceUnit.MM));
