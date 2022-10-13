@@ -1,0 +1,2 @@
+## REV Robotics Hardware Set-up Guide
+This guide was made by Ian Hoang from FTC Team **Eletric Wolves #21301**. Feel free to use the code samples below to get your REV sensors working. If you need help, feel free to contact me by email **ianhoang2006@hotmail.com**. Hope this helps.
