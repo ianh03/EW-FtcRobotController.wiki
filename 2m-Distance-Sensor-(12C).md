@@ -1,4 +1,3 @@
-## 2m Distance Sensor (12C)
 > Link to [Datasheet](https://docs.revrobotics.com/2m-distance-sensor/) from REV
 
 ### ¶ Sensor Object Set-up Example
