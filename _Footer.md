@@ -1,1 +1,0 @@
-_Link to [Datasheet](https://docs.revrobotics.com/2m-distance-sensor/) from REV Robotics_
