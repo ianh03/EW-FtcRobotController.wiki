@@ -9,7 +9,7 @@ DistanceSensor distance = hardwareMap.get(DistanceSensor.class, "distance");
 ```java
 while (opModeIsActive(){
      telemetry.addData("Distance", distance.getDistance(DistanceUnit.MM));
-     telementry.update();
+     telemetry.update();
 }
 ```
 
