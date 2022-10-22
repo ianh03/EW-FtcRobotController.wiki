@@ -1,4 +1,4 @@
-### Object Decleration
+### Object Declaration
 > In this example, the Distance Sensor is plugged into 12C Bus 1, declared as **_distance_** in the Driver Hub Configuration, and the object instantiation is named **_distance_**.
 ```java
 DistanceSensor distance = hardwareMap.get(DistanceSensor.class, "distance");
